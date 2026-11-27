@@ -80,6 +80,7 @@ function titleFromFileName(name) {
 
 function categoryFromName(name) {
   const n = name.toLowerCase();
+  if (/\bai\b/.test(n))                         return "ai";
   if (/animat|motion|graphic/.test(n))          return "motion";
   if (/\breel\b|short-form|short\b/.test(n))    return "reels";
   if (/youtube|vlog|documentary/.test(n))       return "youtube";
@@ -184,6 +185,7 @@ function dataJs(projects, items, overrides) {
    "ads"        → Social Media Ads
    "grading"    → Color Grading
    "motion"     → Motion Graphics
+   "ai"         → AI Videos
    ═════════════════════════════════════════════════════════════ */
 
 const PROFILE = {
@@ -244,6 +246,21 @@ const overrides = loadOverrides();
 console.log(`Scanning Drive folder ${FOLDER_ID} …`);
 const items = await fetchFolderItems(FOLDER_ID);
 console.log(`Found ${items.length} videos in the folder.`);
+
+/* Sub-folders whose videos also belong on the site (id → default category) */
+const SUB_FOLDERS = { "155yqzFg8DYxSXG_u5YsO3uipTppaZVuM": "ai" }; // "AI video ad"
+for (const [subId, cat] of Object.entries(SUB_FOLDERS)) {
+  try {
+    const sub = await fetchFolderItems(subId);
+    console.log(`Found ${sub.length} videos in sub-folder ${subId}.`);
+    for (const it of sub) {
+      if (items.some(i => i.driveId === it.driveId)) continue;
+      items.push(it);
+      if (!overrides[it.driveId]) overrides[it.driveId] = { category: cat };
+      else if (!overrides[it.driveId].category) overrides[it.driveId].category = cat;
+    }
+  } catch (e) { console.warn(`  ! sub-folder ${subId} skipped: ${e.message}`); }
+}
 
 for (const { driveId } of items) if (!overrides[driveId]) overrides[driveId] = {};
 saveOverrides(overrides);

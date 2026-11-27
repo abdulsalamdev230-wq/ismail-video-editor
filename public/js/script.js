@@ -21,6 +21,7 @@
     ads:       "Social Media Ads",
     grading:   "Color Grading",
     motion:    "Motion Graphics",
+    ai:        "AI Videos",
     web:       "Websites",
     android:   "Android Apps",
     games:     "Games",
@@ -549,4 +550,13 @@
 
   // Start the sync engine on page load.
   fetchProjects();
+})();
+
+/* Hide filter chips that have no projects yet (keeps the bar clean) */
+(function () {
+  if (typeof PROJECTS === "undefined") return;
+  document.querySelectorAll(".chip--filter").forEach(function (c) {
+    var f = c.dataset.filter;
+    if (f !== "all" && !PROJECTS.some(function (p) { return p.category === f; })) c.remove();
+  });
 })();
