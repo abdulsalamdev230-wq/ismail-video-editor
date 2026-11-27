@@ -17,6 +17,7 @@
    "grading"    → Color Grading
    "motion"     → Motion Graphics
    "ai"         → AI Videos
+   "drama"      → Drama Ads
    ═════════════════════════════════════════════════════════════ */
 
 const PROFILE = {
@@ -41,6 +42,62 @@ const SKILL_VIDEO = {
 
 /* ── 2. VIDEO PROJECTS (auto-synced) ────────────────────────── */
 const PROJECTS = [
+  {
+    id: "studio-dermal-eye-tightener-drama-ep-1",
+    title: "Studio Dermal — Eye Tightener Drama, Ep. 1",
+    category: "drama",
+    description: "Story-led skincare drama — a real-life moment that builds to the product reveal.",
+    thumbnail: "https://lh3.googleusercontent.com/d/10v2SUWO5nGbpqx4Xf9QbPvFdzsRUYRHR=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=10v2SUWO5nGbpqx4Xf9QbPvFdzsRUYRHR",
+  },
+  {
+    id: "studio-dermal-eye-tightener-drama-ep-2",
+    title: "Studio Dermal — Eye Tightener Drama, Ep. 2",
+    category: "drama",
+    description: "Duty-free makeover scene with a natural hook and an on-camera before/after.",
+    thumbnail: "https://lh3.googleusercontent.com/d/1iMuoKASPExb8WyqZblRjHtOGCk4xhe8Y=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=1iMuoKASPExb8WyqZblRjHtOGCk4xhe8Y",
+  },
+  {
+    id: "studio-dermal-eye-tightener-testimonial",
+    title: "Studio Dermal — Eye Tightener Testimonial",
+    category: "drama",
+    description: "Studio-lit testimonial with calm pacing that lets the result speak.",
+    thumbnail: "https://lh3.googleusercontent.com/d/19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P",
+  },
+  {
+    id: "apilene-drama-ad-variation-1",
+    title: "Apilene — Drama Ad, Variation 1",
+    category: "drama",
+    description: "Pharmacy-set drama ad built around a relatable everyday moment.",
+    thumbnail: "https://lh3.googleusercontent.com/d/1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb",
+  },
+  {
+    id: "apilene-drama-ad-variation-2",
+    title: "Apilene — Drama Ad, Variation 2",
+    category: "drama",
+    description: "Alternate hook and pacing for A/B testing the same story.",
+    thumbnail: "https://lh3.googleusercontent.com/d/1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb",
+  },
+  {
+    id: "apilene-drama-ad-variation-3",
+    title: "Apilene — Drama Ad, Variation 3",
+    category: "drama",
+    description: "Third variation with a fresh opening beat for ad testing.",
+    thumbnail: "https://lh3.googleusercontent.com/d/1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8",
+  },
+  {
+    id: "enjoyspring-3d-animated-story-ad",
+    title: "EnjoySpring — 3D Animated Story Ad",
+    category: "ai",
+    description: "Pixar-style 3D animated ad — character-driven story with an emotional hook.",
+    thumbnail: "https://lh3.googleusercontent.com/d/18VzlC1-cdksGYkivcuJf2LmXoh50YBFt=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=18VzlC1-cdksGYkivcuJf2LmXoh50YBFt",
+  },
   {
     id: "animation-showcase",
     title: "Motion Graphics Showcase",

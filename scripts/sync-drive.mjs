@@ -80,6 +80,7 @@ function titleFromFileName(name) {
 
 function categoryFromName(name) {
   const n = name.toLowerCase();
+  if (/drama/.test(n))                          return "drama";
   if (/\bai\b/.test(n))                         return "ai";
   if (/animat|motion|graphic/.test(n))          return "motion";
   if (/\breel\b|short-form|short\b/.test(n))    return "reels";
@@ -187,6 +188,7 @@ function dataJs(projects, items, overrides) {
    "grading"    → Color Grading
    "motion"     → Motion Graphics
    "ai"         → AI Videos
+   "drama"      → Drama Ads
    ═════════════════════════════════════════════════════════════ */
 
 const PROFILE = {
@@ -241,6 +243,25 @@ const overrides = loadOverrides();
 console.log(`Scanning Drive folder ${FOLDER_ID} …`);
 const items = await fetchFolderItems(FOLDER_ID);
 console.log(`Found ${items.length} videos in the folder.`);
+
+/* Extra Drive folders scanned too (folder id → default category).
+   Hide a single video with "hidden": true in drive-descriptions.json. */
+const EXTRA_FOLDERS = {
+  "1JEa8O26RAvCP2e1nPn0uW3TUe3giKeme": "drama", // Studio Dermal Drama
+  "1X5lLZttIcKlaoa8WXD9F6hkOumzljvjf": "drama", // Studio Dermal Drama / Apilene
+  "1rcBVAilAVic_bZKcQpU-5kSWRWe0LUW3": "ai",    // ENJOYSPRING / Pixar-Style Ad
+};
+for (const [folderId, cat] of Object.entries(EXTRA_FOLDERS)) {
+  try {
+    const extra = await fetchFolderItems(folderId);
+    console.log(`Found ${extra.length} videos in folder ${folderId}.`);
+    for (const it of extra.reverse()) {
+      if (items.some(i => i.driveId === it.driveId)) continue;
+      items.unshift(it);                       // newest folders first on the site
+      overrides[it.driveId] = { category: cat, ...(overrides[it.driveId] || {}) };
+    }
+  } catch (e) { console.warn(`  ! folder ${folderId} skipped: ${e.message}`); }
+}
 
 
 for (const { driveId } of items) if (!overrides[driveId]) overrides[driveId] = {};

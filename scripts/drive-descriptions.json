@@ -5,10 +5,25 @@
     "description": "Product styling, clean pacing and moody lighting for an e-commerce showcase.",
     "hidden": true
   },
+  "10v2SUWO5nGbpqx4Xf9QbPvFdzsRUYRHR": {
+    "title": "Studio Dermal — Eye Tightener Drama, Ep. 1",
+    "category": "drama",
+    "description": "Story-led skincare drama — a real-life moment that builds to the product reveal."
+  },
   "15pV203op-r68xWoKcI3ago4d-yko1gw7": {
     "title": "Oregano — AI Commercial, Cut II",
     "category": "ai",
     "description": "Second delivery of the oregano campaign — new rhythm, tighter cut."
+  },
+  "18VzlC1-cdksGYkivcuJf2LmXoh50YBFt": {
+    "title": "EnjoySpring — 3D Animated Story Ad",
+    "category": "ai",
+    "description": "Pixar-style 3D animated ad — character-driven story with an emotional hook."
+  },
+  "19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P": {
+    "title": "Studio Dermal — Eye Tightener Testimonial",
+    "category": "drama",
+    "description": "Studio-lit testimonial with calm pacing that lets the result speak."
   },
   "1AztTrIyz9ScgQ7UhU5_R2wdR6dx_qHK3": {
     "title": "Sima — Textile Product Commercial",
@@ -47,6 +62,16 @@
     "title": "Vorrax — Home Appliance Commercial",
     "category": "ads",
     "description": "Power-forward appliance ad with sharp product beats."
+  },
+  "1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb": {
+    "title": "Apilene — Drama Ad, Variation 2",
+    "category": "drama",
+    "description": "Alternate hook and pacing for A/B testing the same story."
+  },
+  "1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8": {
+    "title": "Apilene — Drama Ad, Variation 3",
+    "category": "drama",
+    "description": "Third variation with a fresh opening beat for ad testing."
   },
   "1Q45ym55o94obSiNHnTpHHPGA11YDi3F2": {
     "title": "Auto Detailing — Commercial, Cut I",
@@ -108,6 +133,11 @@
     "description": "Earthy, texture-led supplement ad built for social feeds.",
     "hidden": true
   },
+  "1iMuoKASPExb8WyqZblRjHtOGCk4xhe8Y": {
+    "title": "Studio Dermal — Eye Tightener Drama, Ep. 2",
+    "category": "drama",
+    "description": "Duty-free makeover scene with a natural hook and an on-camera before/after."
+  },
   "1jDz_10J83SejZpcPZP50nraZ0ASKPbpF": {
     "title": "Lime & Clove Tonic — Cinematic Product Film",
     "category": "cinematic",
@@ -124,6 +154,11 @@
     "category": "ai",
     "description": "Neon-lit AI campaign ad made for algorithmic feeds."
   },
+  "1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb": {
+    "title": "Apilene — Drama Ad, Variation 1",
+    "category": "drama",
+    "description": "Pharmacy-set drama ad built around a relatable everyday moment."
+  },
   "1qHKuipWG08jDgfXfq3AH07HwPY1XVoTa": {
     "title": "Oregano — AI Commercial, Cut I",
     "category": "ai",
@@ -139,5 +174,10 @@
     "title": "Script 01 — Narrative Cinematic Film",
     "category": "cinematic",
     "description": "Scripted cinematic test edit — graded frames and emotional pacing."
+  },
+  "1zl_sM4FxiJhlV0Y5bj6Uj_5W--gTO1U2": {
+    "title": "EnjoySpring — Hook 3",
+    "category": "ai",
+    "hidden": true
   }
 }
