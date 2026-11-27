@@ -27,8 +27,18 @@ const PROFILE = {
   role: "Professional Video Editor & CapCut Specialist",
 };
 
-/* ── 1. FEATURED SHOWREEL ───────────────────────────────────── */
-const SHOWREEL = null; // showreel section removed
+/* ── 1. FEATURED SHOWCASE (poster section under the hero) ─── */
+const SHOWCASE = {
+  title: "The Reason",
+  subtitle: "A 3D animated hair-care story",
+  description:
+    "A character-driven 3D animated ad: a relatable hook, warm golden-hour grade and captions timed to every beat — built to hold attention from the first second to the offer.",
+  format: "9:16 Vertical",
+  style: "3D Animated · AI-assisted",
+  year: "2026",
+  poster: "https://lh3.googleusercontent.com/d/1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn=w900",
+  mp4: "https://drive.google.com/uc?export=download&id=1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn",
+};
 
 /* ── 1b. CAPCUT SKILLS DEMO (shows in the About / Skills area) ──
    Change which video is featured: set "skillVideo": true in
@@ -76,27 +86,11 @@ const PROJECTS = [
   },
   {
     id: "apilene-drama-ad-variation-1",
-    title: "Apilene — Drama Ad, Variation 1",
+    title: "Apilene — Pharmacy Drama Ad",
     category: "drama",
     description: "Pharmacy-set drama ad built around a relatable everyday moment.",
     thumbnail: "https://lh3.googleusercontent.com/d/1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb=w480",
     mp4: "https://drive.google.com/uc?export=download&id=1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb",
-  },
-  {
-    id: "apilene-drama-ad-variation-2",
-    title: "Apilene — Drama Ad, Variation 2",
-    category: "drama",
-    description: "Alternate hook and pacing for A/B testing the same story.",
-    thumbnail: "https://lh3.googleusercontent.com/d/1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb",
-  },
-  {
-    id: "apilene-drama-ad-variation-3",
-    title: "Apilene — Drama Ad, Variation 3",
-    category: "drama",
-    description: "Third variation with a fresh opening beat for ad testing.",
-    thumbnail: "https://lh3.googleusercontent.com/d/1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8",
   },
   {
     id: "enjoyspring-3d-animated-story-ad",

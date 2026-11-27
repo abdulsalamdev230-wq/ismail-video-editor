@@ -83,11 +83,17 @@
   <header class="nav" id="nav">
     <div class="nav__inner container">
       <a href="#hero" class="nav__brand" aria-label="MI Ismail Visuals, home">
-        <span class="nav__mark" aria-hidden="true">MI</span>
-        <span class="nav__name">Ismail <span class="grad-text">Visuals</span></span>
+        <span class="nav__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="16" cy="9.2" r="2.6"/><circle cx="16" cy="22.8" r="2.6"/><circle cx="9.2" cy="16" r="2.6"/><circle cx="22.8" cy="16" r="2.6"/></g><circle cx="16" cy="16" r="1.4" fill="var(--orange)"/></svg>
+        </span>
+        <span class="nav__id">
+          <span class="nav__name">Ismail Visuals</span>
+          <span class="nav__tag">Video Editor</span>
+        </span>
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#showcase" class="nav__link">Showcase</a>
         <a href="#portfolio" class="nav__link">Work</a>
         <a href="#services" class="nav__link">Services</a>
         <a href="#about" class="nav__link">About</a>
@@ -106,6 +112,7 @@
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="#showcase">Showcase</a>
       <a href="#portfolio">Work</a>
       <a href="#services">Services</a>
       <a href="#about">About</a>
@@ -149,13 +156,13 @@
           </p>
 
           <div class="hero__actions reveal">
-            <a href="#portfolio" class="btn btn--neon btn--glow">
+            <a href="#showcase" class="btn btn--neon btn--glow">
               <span class="btn__play" aria-hidden="true">
                 <svg viewBox="0 0 16 16" width="12" height="12"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
               </span>
-              View My Work
+              Watch Showcase
             </a>
-            <a href="#contact" class="btn btn--ghost">Hire Me</a>
+            <a href="#portfolio" class="btn btn--ghost">View My Work</a>
           </div>
 
           <div class="hero__signature reveal" aria-label="Brand signature">
@@ -187,11 +194,46 @@
     </section>
 
 
+    <!-- ══════════ FEATURED SHOWCASE (poster) ══════════ -->
+    <section class="section showcase" id="showcase">
+      <div class="container showcase__inner">
+        <button class="poster reveal" id="showcasePoster" type="button" aria-label="Play the featured showcase film">
+          <span class="poster__img" id="showcaseImg"></span>
+          <span class="poster__sweep" aria-hidden="true"></span>
+          <span class="poster__top" aria-hidden="true">
+            <span>Ismail Visuals presents</span>
+            <span id="showcaseYear">2026</span>
+          </span>
+          <span class="poster__bottom">
+            <span class="poster__title" id="showcaseTitle">The Reason</span>
+            <span class="poster__sub" id="showcaseSub"></span>
+            <span class="poster__billing" aria-hidden="true">Edited &amp; Colour Graded by <b>Muhammad Ismail</b> · Sound Design <b>Ismail Visuals</b> · Captions &amp; Motion <b>Ismail Visuals</b></span>
+          </span>
+          <span class="poster__play" aria-hidden="true"><span></span></span>
+        </button>
+
+        <div class="showcase__copy">
+          <p class="section__eyebrow reveal">Featured Showcase</p>
+          <h2 class="section__title reveal">One film. <em class="serif-accent grad-text">Every craft.</em></h2>
+          <p class="showcase__desc reveal" id="showcaseDesc"></p>
+          <dl class="showcase__meta reveal">
+            <div><dt>Format</dt><dd id="showcaseFormat"></dd></div>
+            <div><dt>Style</dt><dd id="showcaseStyle"></dd></div>
+            <div><dt>Editor</dt><dd>Muhammad Ismail</dd></div>
+          </dl>
+          <button class="btn btn--neon reveal" id="showcasePlay" type="button">
+            <span class="btn__play" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span>
+            Play the Film
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- ══════════ PORTFOLIO ══════════ -->
     <section class="section portfolio" id="portfolio">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">01 — My Portfolio</p>
+          <p class="section__eyebrow">My Portfolio</p>
           <h2 class="section__title">Watch the <em class="serif-accent grad-text">work.</em></h2>
           <p class="section__sub">
             Every project plays right here — press any card.
@@ -220,7 +262,7 @@
     <section class="section services" id="services">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">02 — My Services</p>
+          <p class="section__eyebrow">My Services</p>
           <h2 class="section__title">What I <em class="serif-accent grad-text">create</em> for you</h2>
         </header>
         <div class="services__grid" id="servicesGrid"><!-- rendered --></div>
@@ -231,7 +273,7 @@
     <section class="section about" id="about">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">03 — About Me &amp; CapCut Skills</p>
+          <p class="section__eyebrow">About Me &amp; CapCut Skills</p>
           <h2 class="section__title">Hi, I'm <em class="serif-accent grad-text">Ismail.</em></h2>
         </header>
 
@@ -291,7 +333,7 @@
     <section class="section contact" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">04 — Contact / Hire Me</p>
+          <p class="section__eyebrow">Contact / Hire Me</p>
           <h2 class="section__title">Your footage. My timeline. <em class="serif-accent grad-text">Let's edit.</em></h2>
           <p class="section__sub">Tell me what you're making, where it will live, and when it's needed.</p>
         </header>
@@ -412,7 +454,8 @@
 
       <nav class="footer__col" aria-label="Footer — sections">
         <h3>Sections</h3>
-          <a href="#portfolio">Work</a>
+          <a href="#showcase">Showcase</a>
+        <a href="#portfolio">Work</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
       </nav>

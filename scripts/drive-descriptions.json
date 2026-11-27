@@ -57,6 +57,12 @@
     "description": "Product-forward ad cut with a clean hook and crisp finish.",
     "hidden": true
   },
+  "1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn": {
+    "title": "The Reason — 3D Animated Hair-Care Story",
+    "category": "ai",
+    "hidden": true,
+    "description": "Featured showcase (shown in its own section, not the grid)."
+  },
   "1L4aAx1zaIrR6PTNPNgEOHJXmVddEcGQP": {
     "title": "Creatine — Performance Fitness Ad",
     "category": "ads",
@@ -71,12 +77,14 @@
   "1NMCDB_BdxGR8N5N7seZLtQJ-Ua_33vKb": {
     "title": "Apilene — Drama Ad, Variation 2",
     "category": "drama",
-    "description": "Alternate hook and pacing for A/B testing the same story."
+    "description": "Alternate hook and pacing for A/B testing the same story.",
+    "hidden": true
   },
   "1Pp0LyEQ3GfTTvhFxDCzo1mCkBwmSqZQ8": {
     "title": "Apilene — Drama Ad, Variation 3",
     "category": "drama",
-    "description": "Third variation with a fresh opening beat for ad testing."
+    "description": "Third variation with a fresh opening beat for ad testing.",
+    "hidden": true
   },
   "1Q45ym55o94obSiNHnTpHHPGA11YDi3F2": {
     "title": "Auto Detailing — Commercial, Cut I",
@@ -160,7 +168,7 @@
     "description": "Neon-lit AI campaign ad made for algorithmic feeds."
   },
   "1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb": {
-    "title": "Apilene — Drama Ad, Variation 1",
+    "title": "Apilene — Pharmacy Drama Ad",
     "category": "drama",
     "description": "Pharmacy-set drama ad built around a relatable everyday moment."
   },

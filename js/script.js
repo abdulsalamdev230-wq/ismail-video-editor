@@ -199,7 +199,30 @@
   /* ────────────────────────────────────────────────────────────
      Showreel stage
   ──────────────────────────────────────────────────────────── */
-  // Showreel section removed — nothing to wire up here.
+  // Featured showcase (poster) — plays in the same lightbox as the grid
+  const SC = typeof SHOWCASE !== "undefined" && SHOWCASE ? SHOWCASE : null;
+  const scSection = document.getElementById("showcase");
+  if (!SC || !scSection) { if (scSection) scSection.remove(); }
+  else {
+    const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v || ""; };
+    const img = document.getElementById("showcaseImg");
+    if (img && SC.poster) img.style.backgroundImage = `url("${String(SC.poster).replace(/"/g, "%22")}")`;
+    setText("showcaseTitle", SC.title); setText("showcaseSub", SC.subtitle);
+    setText("showcaseDesc", SC.description); setText("showcaseFormat", SC.format);
+    setText("showcaseStyle", SC.style); setText("showcaseYear", SC.year);
+    const playShowcase = () => playItem({ title: SC.title, category: "", description: SC.subtitle || "", mp4: SC.mp4, youtube: SC.youtube, thumbnail: SC.poster });
+    ["showcasePoster", "showcasePlay"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", playShowcase); });
+    // subtle 3D tilt on the poster (desktop only)
+    const poster = document.getElementById("showcasePoster");
+    if (poster && HOVER_OK && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      poster.addEventListener("pointermove", (e) => {
+        const r = poster.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        poster.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+      });
+      poster.addEventListener("pointerleave", () => { poster.style.transform = ""; });
+    }
+  }
 
   /* ────────────────────────────────────────────────────────────
      Portfolio (filterable) — fetches from API
@@ -412,7 +435,7 @@
       }
     });
   }, { rootMargin: "-38% 0px -55% 0px" });
-  ["portfolio", "services", "about", "contact"].forEach((id) => {
+  ["showcase", "portfolio", "services", "about", "contact"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) spy.observe(el);
   });

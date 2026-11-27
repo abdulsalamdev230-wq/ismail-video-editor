@@ -198,8 +198,18 @@ const PROFILE = {
   role: "Professional Video Editor & CapCut Specialist",
 };
 
-/* ── 1. FEATURED SHOWREEL ───────────────────────────────────── */
-const SHOWREEL = null; // showreel section removed
+/* ── 1. FEATURED SHOWCASE (poster section under the hero) ─── */
+const SHOWCASE = {
+  title: "The Reason",
+  subtitle: "A 3D animated hair-care story",
+  description:
+    "A character-driven 3D animated ad: a relatable hook, warm golden-hour grade and captions timed to every beat — built to hold attention from the first second to the offer.",
+  format: "9:16 Vertical",
+  style: "3D Animated · AI-assisted",
+  year: "2026",
+  poster: "https://lh3.googleusercontent.com/d/1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn=w900",
+  mp4: "https://drive.google.com/uc?export=download&id=1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn",
+};
 
 /* ── 1b. CAPCUT SKILLS DEMO (shows in the About / Skills area) ──
    Change which video is featured: set "skillVideo": true in
