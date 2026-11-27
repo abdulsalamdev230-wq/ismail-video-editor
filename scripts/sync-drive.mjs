@@ -251,6 +251,14 @@ const EXTRA_FOLDERS = {
   "1X5lLZttIcKlaoa8WXD9F6hkOumzljvjf": "drama", // Studio Dermal Drama / Apilene
   "1rcBVAilAVic_bZKcQpU-5kSWRWe0LUW3": "ai",    // ENJOYSPRING / Pixar-Style Ad
 };
+/* Single Drive files added by hand (file id → file name) */
+const EXTRA_FILES = {
+  "14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb": "Beer Belly 3D Animated Ad",
+};
+for (const [driveId, fileName] of Object.entries(EXTRA_FILES).reverse()) {
+  if (!items.some(i => i.driveId === driveId)) items.unshift({ driveId, fileName });
+}
+
 for (const [folderId, cat] of Object.entries(EXTRA_FOLDERS)) {
   try {
     const extra = await fetchFolderItems(folderId);

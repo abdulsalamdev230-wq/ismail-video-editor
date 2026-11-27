@@ -43,6 +43,14 @@ const SKILL_VIDEO = {
 /* ── 2. VIDEO PROJECTS (auto-synced) ────────────────────────── */
 const PROJECTS = [
   {
+    id: "beer-belly-3d-animated-health-ad",
+    title: "Beer Belly — 3D Animated Health Ad",
+    category: "ai",
+    description: "3D animated health ad with a bold visual hook and clear, punchy captions.",
+    thumbnail: "https://lh3.googleusercontent.com/d/14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb",
+  },
+  {
     id: "studio-dermal-eye-tightener-drama-ep-1",
     title: "Studio Dermal — Eye Tightener Drama, Ep. 1",
     category: "drama",
