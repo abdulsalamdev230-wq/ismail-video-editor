@@ -131,7 +131,8 @@ function skillVideoConst(items, overrides) {
 }
 
 function buildProjects(items, overrides) {
-  return items.map(({ driveId, fileName }) => {
+  // "hidden": true in drive-descriptions.json keeps a video off the site
+  return items.filter(({ driveId }) => !(overrides[driveId] || {}).hidden).map(({ driveId, fileName }) => {
     const ov = overrides[driveId] || {};
     const title = ov.title || titleFromFileName(fileName);
     return {
@@ -196,13 +197,7 @@ const PROFILE = {
 };
 
 /* ── 1. FEATURED SHOWREEL ───────────────────────────────────── */
-const SHOWREEL = {
-  title: "2026 — The Showreel",
-  description:
-    "One screen. Every skill. A fast-cut journey through my editing — pacing, transitions, colour and sound working as one.",
-  thumbnail: "${thumbUrl(sr, 960)}",
-  mp4: "https://drive.google.com/uc?export=download&id=${sr}",
-};
+const SHOWREEL = null; // showreel section removed
 
 /* ── 1b. CAPCUT SKILLS DEMO (shows in the About / Skills area) ──
    Change which video is featured: set "skillVideo": true in
@@ -247,20 +242,6 @@ console.log(`Scanning Drive folder ${FOLDER_ID} …`);
 const items = await fetchFolderItems(FOLDER_ID);
 console.log(`Found ${items.length} videos in the folder.`);
 
-/* Sub-folders whose videos also belong on the site (id → default category) */
-const SUB_FOLDERS = { "155yqzFg8DYxSXG_u5YsO3uipTppaZVuM": "ai" }; // "AI video ad"
-for (const [subId, cat] of Object.entries(SUB_FOLDERS)) {
-  try {
-    const sub = await fetchFolderItems(subId);
-    console.log(`Found ${sub.length} videos in sub-folder ${subId}.`);
-    for (const it of sub) {
-      if (items.some(i => i.driveId === it.driveId)) continue;
-      items.push(it);
-      if (!overrides[it.driveId]) overrides[it.driveId] = { category: cat };
-      else if (!overrides[it.driveId].category) overrides[it.driveId].category = cat;
-    }
-  } catch (e) { console.warn(`  ! sub-folder ${subId} skipped: ${e.message}`); }
-}
 
 for (const { driveId } of items) if (!overrides[driveId]) overrides[driveId] = {};
 saveOverrides(overrides);

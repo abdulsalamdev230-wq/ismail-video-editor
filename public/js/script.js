@@ -198,29 +198,7 @@
   /* ────────────────────────────────────────────────────────────
      Showreel stage
   ──────────────────────────────────────────────────────────── */
-  const SR = typeof SHOWREEL !== "undefined" ? SHOWREEL : {};
-  const stage = $("#showreelStage");
-  const srReady = !!(String(SR.mp4 || "").trim() || String(SR.youtube || "").trim());
-
-  $("#showreelMedia").innerHTML = SR.thumbnail
-    ? `<img src="${esc(SR.thumbnail)}" alt="Showreel cover" />`
-    : `<div class="ph-art" aria-hidden="true"><span class="ph-art__glyph">${ICON_PLAY.replace('width="20" height="20"', 'width="34" height="34"')}</span></div>`;
-  $("#showreelDesc").textContent = SR.description || "";
-  if (SR.duration) $("#showreelDuration").textContent = SR.duration;
-  $("#showreelNote").hidden = srReady;
-
-  function openShowreel() {
-    if (!srReady) { toast("Your showreel isn’t added yet — set its mp4 or youtube link in js/data.js."); return; }
-    playItem({ title: SR.title || "Showreel", category: "", description: SR.description || "", mp4: SR.mp4, youtube: SR.youtube, duration: SR.duration });
-  }
-  stage.addEventListener("click", openShowreel);
-  stage.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openShowreel(); }
-  });
-  $("#heroShowreelBtn").addEventListener("click", () => {
-    $("#showreel").scrollIntoView({ behavior: "smooth" });
-    if (srReady) setTimeout(openShowreel, 700);
-  });
+  // Showreel section removed — nothing to wire up here.
 
   /* ────────────────────────────────────────────────────────────
      Portfolio (filterable) — fetches from API
@@ -433,7 +411,7 @@
       }
     });
   }, { rootMargin: "-38% 0px -55% 0px" });
-  ["showreel", "portfolio", "services", "about", "contact"].forEach((id) => {
+  ["portfolio", "services", "about", "contact"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) spy.observe(el);
   });

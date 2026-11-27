@@ -88,7 +88,6 @@
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
-        <a href="#showreel" class="nav__link">Showreel</a>
         <a href="#portfolio" class="nav__link">Work</a>
         <a href="#services" class="nav__link">Services</a>
         <a href="#about" class="nav__link">About</a>
@@ -107,7 +106,6 @@
 
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <nav class="mobile-menu__nav" aria-label="Mobile">
-      <a href="#showreel">Showreel</a>
       <a href="#portfolio">Work</a>
       <a href="#services">Services</a>
       <a href="#about">About</a>
@@ -151,13 +149,13 @@
           </p>
 
           <div class="hero__actions reveal">
-            <button class="btn btn--neon btn--glow" id="heroShowreelBtn" type="button">
+            <a href="#portfolio" class="btn btn--neon btn--glow">
               <span class="btn__play" aria-hidden="true">
                 <svg viewBox="0 0 16 16" width="12" height="12"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
               </span>
-              Watch Showreel
-            </button>
-            <a href="#portfolio" class="btn btn--ghost">Explore My Work</a>
+              View My Work
+            </a>
+            <a href="#contact" class="btn btn--ghost">Hire Me</a>
           </div>
 
           <div class="hero__signature reveal" aria-label="Brand signature">
@@ -188,44 +186,12 @@
       </div>
     </section>
 
-    <!-- ══════════ SHOWREEL ══════════ -->
-    <section class="section showreel" id="showreel">
-      <div class="container">
-        <header class="section__head reveal">
-          <p class="section__eyebrow">01 — Featured Showreel</p>
-          <h2 class="section__title">Everything, in <em class="serif-accent grad-text">one screen.</em></h2>
-        </header>
-
-        <figure class="stage reveal" id="showreelStage" role="button" tabindex="0" aria-label="Play the featured showreel">
-          <div class="stage__media" id="showreelMedia"></div>
-          <span class="stage__rec" aria-hidden="true"><i></i>SHOWREEL</span>
-          <span class="stage__play" aria-hidden="true"><span></span></span>
-        </figure>
-
-        <div class="stage__meta reveal">
-          <div>
-            <span class="stage__meta-label">Runtime</span>
-            <span class="stage__meta-value mono" id="showreelDuration">—:—</span>
-          </div>
-          <div>
-            <span class="stage__meta-label">Editor</span>
-            <span class="stage__meta-value">Muhammad Ismail</span>
-          </div>
-          <div>
-            <span class="stage__meta-label">Primary Software</span>
-            <span class="stage__meta-value grad-text mono">CAPCUT</span>
-          </div>
-        </div>
-        <p class="showreel__desc reveal" id="showreelDesc"></p>
-        <p class="placeholder-note reveal" id="showreelNote" hidden>Add your showreel in <code>js/data.js</code> — its cover and runtime appear here automatically.</p>
-      </div>
-    </section>
 
     <!-- ══════════ PORTFOLIO ══════════ -->
     <section class="section portfolio" id="portfolio">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">02 — My Portfolio</p>
+          <p class="section__eyebrow">01 — My Portfolio</p>
           <h2 class="section__title">Watch the <em class="serif-accent grad-text">work.</em></h2>
           <p class="section__sub">
             Every project plays right here — press any card.
@@ -253,7 +219,7 @@
     <section class="section services" id="services">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">03 — My Services</p>
+          <p class="section__eyebrow">02 — My Services</p>
           <h2 class="section__title">What I <em class="serif-accent grad-text">create</em> for you</h2>
         </header>
         <div class="services__grid" id="servicesGrid"><!-- rendered --></div>
@@ -264,7 +230,7 @@
     <section class="section about" id="about">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">04 — About Me &amp; CapCut Skills</p>
+          <p class="section__eyebrow">03 — About Me &amp; CapCut Skills</p>
           <h2 class="section__title">Hi, I'm <em class="serif-accent grad-text">Ismail.</em></h2>
         </header>
 
@@ -324,7 +290,7 @@
     <section class="section contact" id="contact">
       <div class="container">
         <header class="section__head reveal">
-          <p class="section__eyebrow">05 — Contact / Hire Me</p>
+          <p class="section__eyebrow">04 — Contact / Hire Me</p>
           <h2 class="section__title">Your footage. My timeline. <em class="serif-accent grad-text">Let's edit.</em></h2>
           <p class="section__sub">Tell me what you're making, where it will live, and when it's needed.</p>
         </header>
@@ -445,8 +411,7 @@
 
       <nav class="footer__col" aria-label="Footer — sections">
         <h3>Sections</h3>
-        <a href="#showreel">Showreel</a>
-        <a href="#portfolio">Work</a>
+          <a href="#portfolio">Work</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
       </nav>

@@ -2,7 +2,8 @@
   "10XVKqP1Jf06lab3e6IfPZRJTeXuVCi0W": {
     "title": "Ventora — Modular Living Film",
     "category": "cinematic",
-    "description": "Product styling, clean pacing and moody lighting for an e-commerce showcase."
+    "description": "Product styling, clean pacing and moody lighting for an e-commerce showcase.",
+    "hidden": true
   },
   "15pV203op-r68xWoKcI3ago4d-yko1gw7": {
     "title": "Oregano — AI Commercial, Cut II",
@@ -12,7 +13,8 @@
   "1AztTrIyz9ScgQ7UhU5_R2wdR6dx_qHK3": {
     "title": "Sima — Textile Product Commercial",
     "category": "ads",
-    "description": "Soft-goods promo showing the fabric quality up close."
+    "description": "Soft-goods promo showing the fabric quality up close.",
+    "hidden": true
   },
   "1BYMzZmjagMEGVvJvgaynnlmDtzcSRKSD": {
     "title": "Auto Detailing — Commercial, Cut II",
@@ -32,17 +34,14 @@
   "1EwKIcCVA-2OJ9oOAEJ-4dxf_2k48WMv2": {
     "title": "BlendSmart — Product Commercial",
     "category": "ads",
-    "description": "Product-forward ad cut with a clean hook and crisp finish."
+    "description": "Product-forward ad cut with a clean hook and crisp finish.",
+    "hidden": true
   },
   "1L4aAx1zaIrR6PTNPNgEOHJXmVddEcGQP": {
     "title": "Creatine — Performance Fitness Ad",
     "category": "ads",
-    "description": "Energetic supplement promo tuned for short-form feeds."
-  },
-  "1Mlk5Z0W7B3fUIgCgMcvwYFWpGvfxVFuX": {
-    "title": "LEVI — AI Brand Film",
-    "category": "ai",
-    "description": "AI-generated brand film with cinematic lighting and a confident, premium pace."
+    "description": "Energetic supplement promo tuned for short-form feeds.",
+    "hidden": true
   },
   "1Mz4pQopWkzh3aTHRlCO49yH5q9ibHEvR": {
     "title": "Vorrax — Home Appliance Commercial",
@@ -57,7 +56,8 @@
   "1S3WDoac-jEoDwY59RT5uG8_ZESg_COGL": {
     "title": "Essential Tee — Apparel Film",
     "category": "cinematic",
-    "description": "A clean, product-forward cinematic look for apparel."
+    "description": "A clean, product-forward cinematic look for apparel.",
+    "hidden": true
   },
   "1SqiKN-UFtKMNVUF6_e1BGGLAiLfiKbWC": {
     "title": "Deep Collagen — AI Skincare Commercial",
@@ -72,7 +72,8 @@
   "1TiB1u3xVnwrs8slDsJ7AUpXZ7mWrz_15": {
     "title": "C.Socks — Apparel Commercial",
     "category": "ads",
-    "description": "Playful apparel promo built around quick, rhythmic product shots."
+    "description": "Playful apparel promo built around quick, rhythmic product shots.",
+    "hidden": true
   },
   "1UlJQXdH78fAC3G4tosu1WvERq1uTs3Y4": {
     "title": "Mana Gummies — Product Commercial",
@@ -82,22 +83,19 @@
   "1XA_ITqpbQHQpOopnlN-_IesD6n58a8zM": {
     "title": "Vayora — Sleep Product Film",
     "category": "cinematic",
-    "description": "Product cinematography that makes comfort feel premium."
+    "description": "Product cinematography that makes comfort feel premium.",
+    "hidden": true
   },
   "1ZpivQ-Gl1RK4V_Ft0bPv69EUI4dRn600": {
     "title": "Brand Reel — Advertising Showcase",
     "category": "ads",
-    "description": "A sample ad reel showing brand-forward cuts and pacing."
+    "description": "A sample ad reel showing brand-forward cuts and pacing.",
+    "hidden": true
   },
   "1_mPqd8Nap_WcgxniaEF6UHF3Fu1RFI4a": {
     "title": "Corvael — Premium Product Commercial",
     "category": "ads",
     "description": "Sleek commercial edit — premium look, snappy transitions."
-  },
-  "1_y8yCeexQZdeOFrJxcFf4B6wvAflyDGl": {
-    "title": "LUNA — AI Commercial",
-    "category": "ai",
-    "description": "Dreamlike AI commercial with soft, moonlit tones and smooth transitions."
   },
   "1dS6vYLUI-nI09A6hADNt_Fv4Y7PK4zcs": {
     "title": "SRENE — AI Visual Film",
@@ -107,7 +105,8 @@
   "1h1X4fOkgskb88T4JbV3obmvT8-au8naN": {
     "title": "Shilajit — Wellness Product Ad",
     "category": "ads",
-    "description": "Earthy, texture-led supplement ad built for social feeds."
+    "description": "Earthy, texture-led supplement ad built for social feeds.",
+    "hidden": true
   },
   "1jDz_10J83SejZpcPZP50nraZ0ASKPbpF": {
     "title": "Lime & Clove Tonic — Cinematic Product Film",
@@ -130,15 +129,11 @@
     "category": "ai",
     "description": "Food-forward AI ad with appetite-driven pacing."
   },
-  "1qQC78xWw8z9X6FEm7Xnk-MwW4BpOFh0O": {
-    "title": "METTEO — AI Campaign Film",
-    "category": "ai",
-    "description": "Bold AI campaign piece cut for impact — strong hook, sharp rhythm, clean finish."
-  },
   "1tZvrkR6JJqFc6C-u43pRKtX0LuFP9Ojj": {
     "title": "French Edit — Short-Form Commercial",
     "category": "ads",
-    "description": "Stylish short-form cut with an international feel."
+    "description": "Stylish short-form cut with an international feel.",
+    "hidden": true
   },
   "1taUhOqrMxd8CNfjM8dagVdvBdbRDEp6N": {
     "title": "Script 01 — Narrative Cinematic Film",
