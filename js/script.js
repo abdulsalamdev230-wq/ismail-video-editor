@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   ISMAIL VISUALS — portfolio engine (Google Drive sync v2.0)
+   MIG EDITS — portfolio engine (Google Drive sync v2.0)
    Fetches projects from the secure API (worker/projects.json)
    Renders everything · zero dependencies · no hard-coded lists
    ═══════════════════════════════════════════════════════════════ */
@@ -187,9 +187,11 @@
       frames.forEach((f) => f.prepend(img.cloneNode(true)));
       const mini = $("#heroMini");
       mini.removeAttribute("data-mini-out");
-      mini.src = PROFILE_CFG.image + "?v=" + Date.now();
+      mini.src = img.src;
     });
     img.addEventListener("error", () => {
+      // remote photo unavailable → fall back to the local copy once
+      if (img.src.indexOf("images/profile.jpg") === -1) { img.src = "images/profile.jpg"; return; }
       document.body.setAttribute("data-mini-hidden", "");
     });
     img.src = PROFILE_CFG.image;

@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   ISMAIL VISUALS — MUHAMMAD ISMAIL
+   MIG EDITS — MUHAMMAD ISMAIL
    Professional Video Editor & CapCut Specialist
    ─────────────────────────────────────────────────────────────
    ⚡ AUTO-GENERATED file — synced from the public Google Drive
@@ -21,9 +21,9 @@
    ═════════════════════════════════════════════════════════════ */
 
 const PROFILE = {
-  image: "images/profile.jpg",
+  image: "https://lh3.googleusercontent.com/d/1dr3erFGify2n_ADylAHa0d03nxxjuRno=w900",
   signature: "Muhammad Ismail",
-  studio: "ISMAIL VISUALS",
+  studio: "MIG EDITS",
   role: "Professional Video Editor & CapCut Specialist",
 };
 

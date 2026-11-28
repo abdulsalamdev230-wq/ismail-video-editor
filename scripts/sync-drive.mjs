@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * ISMAIL VISUALS ── Google Drive → Portfolio auto-sync (zero dependencies)
+ * MIG EDITS ── Google Drive → Portfolio auto-sync (zero dependencies)
  *
  * Scans the PUBLIC Google Drive folder and regenerates js/data.js +
  * public/js/data.js so every new upload appears on the website
@@ -170,7 +170,7 @@ function dataJs(projects, items, overrides) {
   const sr = showreelId;
   const sv = skillVideoConst(items, overrides);
   return `/* ═══════════════════════════════════════════════════════════════
-   ISMAIL VISUALS — MUHAMMAD ISMAIL
+   MIG EDITS — MUHAMMAD ISMAIL
    Professional Video Editor & CapCut Specialist
    ─────────────────────────────────────────────────────────────
    ⚡ AUTO-GENERATED file — synced from the public Google Drive
@@ -192,9 +192,9 @@ function dataJs(projects, items, overrides) {
    ═════════════════════════════════════════════════════════════ */
 
 const PROFILE = {
-  image: "images/profile.jpg",
+  image: "https://lh3.googleusercontent.com/d/1dr3erFGify2n_ADylAHa0d03nxxjuRno=w900",
   signature: "Muhammad Ismail",
-  studio: "ISMAIL VISUALS",
+  studio: "MIG EDITS",
   role: "Professional Video Editor & CapCut Specialist",
 };
 
