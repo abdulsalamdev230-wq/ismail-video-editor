@@ -1392,8 +1392,6 @@ main, header, footer, section { position: relative; z-index: 2; }
 .poster:hover .poster__play { background: var(--orange); border-color: var(--orange); }
 .poster:hover .poster__play span { border-left-color: #10182a; }
 @keyframes play-ring { from { transform: scale(.85); opacity: 1; } to { transform: scale(1.45); opacity: 0; } }
-.poster.reveal { transform: translateY(40px) rotate(-2deg) scale(.96); }
-.poster.reveal.in-view { transform: none; }
 
 .showcase__desc { color: var(--text-2); font-size: 1.02rem; max-width: 52ch; margin: 18px 0 26px; }
 .showcase__meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0 0 30px; max-width: 520px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -1408,3 +1406,18 @@ main, header, footer, section { position: relative; z-index: 2; }
 }
 @media (max-width: 480px) { .showcase__meta { grid-template-columns: 1fr 1fr; } .showcase__meta div:last-child { display: none; } }
 @media (prefers-reduced-motion: reduce) { .poster__img, .poster__sweep, .poster__play::after, .nav__mark svg { animation: none !important; } }
+
+/* Featured films — two posters */
+.showcase__head { max-width: 720px; margin: 0 auto clamp(36px, 5vw, 56px); text-align: center; }
+.showcase__head .section__eyebrow { justify-content: center; }
+.showcase__intro { color: var(--text-2); font-size: 1.02rem; margin-top: 14px; }
+.showcase__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: clamp(24px, 4vw, 56px); }
+.film { display: flex; flex-direction: column; gap: 18px; }
+.film.reveal { transform: translateY(50px) scale(.96); transition-delay: var(--d, 0ms); }
+.film.reveal.in-view { transform: none; }
+.film__desc { color: var(--text-2); font-size: .92rem; line-height: 1.6; margin: 0; }
+.film__meta { display: flex; gap: 8px; margin: 10px 0 0; }
+.film__meta span { font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--text); }
+.film:nth-child(2) .poster__sub { color: var(--teal); }
+@media (max-width: 760px) { .showcase__grid { grid-template-columns: minmax(0, 340px); } }
+.showcase__head .section__title { text-wrap: balance; }

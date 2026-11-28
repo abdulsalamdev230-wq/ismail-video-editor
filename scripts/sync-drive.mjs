@@ -198,18 +198,31 @@ const PROFILE = {
   role: "Professional Video Editor & CapCut Specialist",
 };
 
-/* ── 1. FEATURED SHOWCASE (poster section under the hero) ─── */
-const SHOWCASE = {
-  title: "The Reason",
-  subtitle: "A 3D animated hair-care story",
-  description:
-    "A character-driven 3D animated ad: a relatable hook, warm golden-hour grade and captions timed to every beat — built to hold attention from the first second to the offer.",
-  format: "9:16 Vertical",
-  style: "3D Animated · AI-assisted",
-  year: "2026",
-  poster: "https://lh3.googleusercontent.com/d/1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn=w900",
-  mp4: "https://drive.google.com/uc?export=download&id=1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn",
-};
+/* ── 1. FEATURED SHOWCASE (film posters under the hero) ───── */
+const SHOWCASES = [
+  {
+    title: "The Reason",
+    subtitle: "A hair-care story",
+    description:
+      "A relatable hook, a warm golden-hour grade and captions timed to every beat — built to hold attention from the first second to the offer.",
+    format: "9:16 Vertical",
+    style: "3D Animated",
+    year: "2026",
+    poster: "https://lh3.googleusercontent.com/d/1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn=w900",
+    mp4: "https://drive.google.com/uc?export=download&id=1G6BPFeA8NkjnQvxCxsIEginqNvbAHPLn",
+  },
+  {
+    title: "The Last Feast",
+    subtitle: "Cleantra · a gut-health tale",
+    description:
+      "A gothic castle, a monster's banquet and a story that lands the product with humour — moody candle-lit grade, crisp timing and cinematic sound.",
+    format: "9:16 Vertical",
+    style: "3D Animated",
+    year: "2026",
+    poster: "https://lh3.googleusercontent.com/d/1vr1ywwNkyXPuWDDhqndF-7LgV5PMmJUr=w900",
+    mp4: "https://drive.google.com/uc?export=download&id=1vr1ywwNkyXPuWDDhqndF-7LgV5PMmJUr",
+  },
+];
 
 /* ── 1b. CAPCUT SKILLS DEMO (shows in the About / Skills area) ──
    Change which video is featured: set "skillVideo": true in

@@ -199,29 +199,43 @@
   /* ────────────────────────────────────────────────────────────
      Showreel stage
   ──────────────────────────────────────────────────────────── */
-  // Featured showcase (poster) — plays in the same lightbox as the grid
-  const SC = typeof SHOWCASE !== "undefined" && SHOWCASE ? SHOWCASE : null;
+  // Featured films (posters) — play in the same lightbox as the grid
+  const FILMS = typeof SHOWCASES !== "undefined" && Array.isArray(SHOWCASES) ? SHOWCASES : [];
   const scSection = document.getElementById("showcase");
-  if (!SC || !scSection) { if (scSection) scSection.remove(); }
+  const scGrid = document.getElementById("showcaseGrid");
+  if (!FILMS.length || !scGrid) { if (scSection) scSection.remove(); }
   else {
-    const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v || ""; };
-    const img = document.getElementById("showcaseImg");
-    if (img && SC.poster) img.style.backgroundImage = `url("${String(SC.poster).replace(/"/g, "%22")}")`;
-    setText("showcaseTitle", SC.title); setText("showcaseSub", SC.subtitle);
-    setText("showcaseDesc", SC.description); setText("showcaseFormat", SC.format);
-    setText("showcaseStyle", SC.style); setText("showcaseYear", SC.year);
-    const playShowcase = () => playItem({ title: SC.title, category: "", description: SC.subtitle || "", mp4: SC.mp4, youtube: SC.youtube, thumbnail: SC.poster });
-    ["showcasePoster", "showcasePlay"].forEach((id) => { const b = document.getElementById(id); if (b) b.addEventListener("click", playShowcase); });
-    // subtle 3D tilt on the poster (desktop only)
-    const poster = document.getElementById("showcasePoster");
-    if (poster && HOVER_OK && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      poster.addEventListener("pointermove", (e) => {
-        const r = poster.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-        poster.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
-      });
-      poster.addEventListener("pointerleave", () => { poster.style.transform = ""; });
-    }
+    scGrid.innerHTML = FILMS.map((f, i) => `
+      <article class="film reveal" style="--d:${i * 120}ms">
+        <button class="poster" type="button" data-film="${i}" aria-label="Play ${esc(f.title)}">
+          <span class="poster__img" style="background-image:url('${esc(f.poster || "")}')"></span>
+          <span class="poster__sweep" aria-hidden="true"></span>
+          <span class="poster__top" aria-hidden="true"><span>A Muhammad Ismail Film</span><span>${esc(f.year || "")}</span></span>
+          <span class="poster__bottom">
+            <span class="poster__title">${esc(f.title)}</span>
+            <span class="poster__sub">${esc(f.subtitle || "")}</span>
+            <span class="poster__billing" aria-hidden="true">Edited, Colour Graded &amp; Sound Designed by <b>Muhammad Ismail</b></span>
+          </span>
+          <span class="poster__play" aria-hidden="true"><span></span></span>
+        </button>
+        <div class="film__info">
+          <p class="film__desc">${esc(f.description || "")}</p>
+          <p class="film__meta"><span>${esc(f.format || "")}</span><span>${esc(f.style || "")}</span></p>
+        </div>
+      </article>`).join("");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    scGrid.querySelectorAll(".poster").forEach((poster) => {
+      const f = FILMS[+poster.dataset.film];
+      poster.addEventListener("click", () => playItem({ title: f.title, category: "", description: f.subtitle || "", mp4: f.mp4, youtube: f.youtube, thumbnail: f.poster }));
+      if (HOVER_OK && !reduce) {
+        poster.addEventListener("pointermove", (e) => {
+          const r = poster.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          poster.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+        });
+        poster.addEventListener("pointerleave", () => { poster.style.transform = ""; });
+      }
+    });
   }
 
   /* ────────────────────────────────────────────────────────────
