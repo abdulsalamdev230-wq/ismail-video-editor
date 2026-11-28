@@ -138,14 +138,6 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1BYMzZmjagMEGVvJvgaynnlmDtzcSRKSD",
   },
   {
-    id: "cleantra-pixar-ad",
-    title: "Cleantra Pixar ad",
-    category: "ads",
-    description: "Fresh upload straight from my Drive folder — auto-synced to this portfolio.",
-    thumbnail: "https://lh3.googleusercontent.com/d/1vr1ywwNkyXPuWDDhqndF-7LgV5PMmJUr=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=1vr1ywwNkyXPuWDDhqndF-7LgV5PMmJUr",
-  },
-  {
     id: "corvael-premium-product-commercial",
     title: "Corvael — Premium Product Commercial",
     category: "ads",
