@@ -255,6 +255,19 @@
     });
   }
 
+  // Warm up a video the moment someone hovers / touches its card, so it
+  // starts faster when they tap play.
+  const warmed = new Set();
+  function warmVideo(mp4) {
+    if (typeof LOCAL_VIDEOS === "undefined") return;
+    const m = String(mp4 || "").match(/id=([-\w]{10,})/);
+    const local = m && LOCAL_VIDEOS[m[1]];
+    if (!local || warmed.has(local)) return;
+    warmed.add(local);
+    fetch(local, { headers: { Range: "bytes=0-524287" } }).catch(() => {});
+  }
+  window.__warmVideo = warmVideo;
+
   /* ────────────────────────────────────────────────────────────
      Portfolio (filterable) — fetches from API
   ──────────────────────────────────────────────────────────── */
@@ -330,6 +343,22 @@
       if (item) playItem(item);
     }
   });
+
+  /* warm the fast copy on hover (desktop) or first touch (phones) */
+  ["pointerenter", "touchstart", "focusin"].forEach((ev) =>
+    portfolioGrid.addEventListener(ev, (e) => {
+      const card = e.target.closest && e.target.closest(".film-card");
+      if (!card) return;
+      const item = PROJECTS.find((x) => x.id === card.dataset.id);
+      if (item) warmVideo(item.mp4);
+    }, { passive: true, capture: true })
+  );
+  if (scGrid) ["pointerenter", "touchstart"].forEach((ev) =>
+    scGrid.addEventListener(ev, (e) => {
+      const p = e.target.closest && e.target.closest(".poster");
+      if (p && FILMS[+p.dataset.film]) warmVideo(FILMS[+p.dataset.film].mp4);
+    }, { passive: true, capture: true })
+  );
 
   /* hover silent mp4 preview (desktop) */
   if (HOVER_OK) {
