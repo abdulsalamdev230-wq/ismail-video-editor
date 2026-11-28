@@ -38,17 +38,17 @@ async function fetchFolderItems(folderId) {
   const html = await res.text();
 
   // Each item tile: aria-label="<name> Video [Shared]" ... ssk='5:<token>:<FILE_ID>-0-16'
+  // Keyed by file id, not name — two videos may share the same file name.
   const seen = new Map();
   const re = /aria-label="([^"]+?) Video(?: Shared)?"/g;
   let m;
   while ((m = re.exec(html))) {
-    if (seen.has(m[1])) continue;
     const after = html.slice(m.index, m.index + 500);
     const id = (after.match(/ssk='5:[^:]+:([-\w]+?)-0-\d+'/) || [])[1];
-    if (id) seen.set(m[1], id);
+    if (id) { if (!seen.has(id)) seen.set(id, m[1]); }
     else console.warn(`  ! no file id resolved for "${decodeEntities(m[1])}"`);
   }
-  return [...seen].map(([rawName, driveId]) => ({
+  return [...seen].map(([driveId, rawName]) => ({
     driveId,
     fileName: decodeEntities(rawName),
   }));
