@@ -89,9 +89,8 @@
     videos.forEach((el) => {
       if (el.pause) el.pause();
     });
-    iframes.forEach((el) => {
-      if (el.tagName === "IFRAME") el.src = el.src;
-    });
+    videos.forEach((el) => { el.removeAttribute("src"); if (el.load) el.load(); });
+    iframes.forEach((el) => el.remove());
     activeModal = null;
     if (lastFocused) lastFocused.focus({ preventScroll: true });
   }
@@ -132,8 +131,15 @@
     // Clean up any existing video elements in the modal first
     $("#vmBody").querySelectorAll("video, iframe").forEach((el) => el.remove());
 
+    // Fast path: a light copy hosted on this site (made by scripts/fast-videos.mjs)
+    const local = di && typeof LOCAL_VIDEOS !== "undefined" ? LOCAL_VIDEOS[di] : "";
+
     let player;
-    if (di) {
+    if (local) {
+      const posterAttr = item.thumbnail ? ` poster="${esc(String(item.thumbnail).replace(/=w\d+$/, "=w960"))}"` : "";
+      player = `<video src="${esc(local)}"${posterAttr} controls autoplay playsinline preload="auto"
+        data-drive="${esc(di)}" title="${esc(item.title)}"></video>`;
+    } else if (di) {
       // Google Drive player: the /preview iframe streams the file correctly,
       // whereas uc?export=download gets blocked by Google's redirect page.
       player = `<iframe src="https://drive.google.com/file/d/${esc(di)}/preview"
@@ -169,6 +175,15 @@
         <p>${esc(item.description || "")}</p>
       </div>`;
     openModal(videoModal);
+    const v = $("#vmBody video[data-drive]");
+    if (v) {
+      v.addEventListener("error", () => {
+        v.outerHTML = `<iframe src="https://drive.google.com/file/d/${esc(v.dataset.drive)}/preview"
+          title="${esc(item.title)}" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+      }, { once: true });
+      const p = v.play && v.play();
+      if (p && p.catch) p.catch(() => {}); // autoplay may be blocked — controls stay visible
+    }
   }
 
   /* ────────────────────────────────────────────────────────────

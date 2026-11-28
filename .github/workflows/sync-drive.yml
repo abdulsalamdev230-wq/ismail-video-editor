@@ -29,6 +29,7 @@ env:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -36,15 +37,22 @@ jobs:
       - name: Scan Drive folder & regenerate data.js
         run: node scripts/sync-drive.mjs
 
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Make fast 720p copies of videos (Drive streams slowly)
+        run: node scripts/fast-videos.mjs
+
       - name: Commit synced data (if changed)
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add js/data.js public/js/data.js scripts/drive-descriptions.json
+          git add js/data.js public/js/data.js scripts/drive-descriptions.json js/videos.js public/js/videos.js videos
           if git diff --cached --quiet; then
             echo "No changes since last sync"
           else
             git commit -m "auto(sync): refresh portfolio videos from Google Drive [skip ci]"
+            git pull --rebase --autostash origin main || true
             git push
             echo "SYNCED=$(grep -c '    id:' js/data.js)" >> $GITHUB_OUTPUT
           fi
