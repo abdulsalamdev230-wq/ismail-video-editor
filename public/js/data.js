@@ -53,12 +53,28 @@ const SKILL_VIDEO = {
 /* ── 2. VIDEO PROJECTS (auto-synced) ────────────────────────── */
 const PROJECTS = [
   {
-    id: "beer-belly-3d-animated-health-ad",
-    title: "Beer Belly — 3D Animated Health Ad",
+    id: "enjoyspring-3d-animated-story-ad",
+    title: "EnjoySpring — 3D Animated Story Ad",
     category: "ai",
-    description: "3D animated health ad with a bold visual hook and clear, punchy captions.",
-    thumbnail: "https://lh3.googleusercontent.com/d/14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb",
+    description: "Pixar-style 3D animated ad — character-driven story with an emotional hook.",
+    thumbnail: "https://lh3.googleusercontent.com/d/18VzlC1-cdksGYkivcuJf2LmXoh50YBFt=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=18VzlC1-cdksGYkivcuJf2LmXoh50YBFt",
+  },
+  {
+    id: "apilene-pharmacy-drama-ad",
+    title: "Apilene — Pharmacy Drama Ad",
+    category: "drama",
+    description: "Pharmacy-set drama ad built around a relatable everyday moment.",
+    thumbnail: "https://lh3.googleusercontent.com/d/1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb",
+  },
+  {
+    id: "studio-dermal-eye-tightener-testimonial",
+    title: "Studio Dermal — Eye Tightener Testimonial",
+    category: "drama",
+    description: "Studio-lit testimonial with calm pacing that lets the result speak.",
+    thumbnail: "https://lh3.googleusercontent.com/d/19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P",
   },
   {
     id: "studio-dermal-eye-tightener-drama-ep-1",
@@ -77,31 +93,15 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1iMuoKASPExb8WyqZblRjHtOGCk4xhe8Y",
   },
   {
-    id: "studio-dermal-eye-tightener-testimonial",
-    title: "Studio Dermal — Eye Tightener Testimonial",
-    category: "drama",
-    description: "Studio-lit testimonial with calm pacing that lets the result speak.",
-    thumbnail: "https://lh3.googleusercontent.com/d/19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=19hU71kTmoiLijvDdUw60rPU0xqLU9Y4P",
-  },
-  {
-    id: "apilene-drama-ad-variation-1",
-    title: "Apilene — Pharmacy Drama Ad",
-    category: "drama",
-    description: "Pharmacy-set drama ad built around a relatable everyday moment.",
-    thumbnail: "https://lh3.googleusercontent.com/d/1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=1pGXFMYZj-3Iepb9HgHNyGsEpRvOAXapb",
-  },
-  {
-    id: "enjoyspring-3d-animated-story-ad",
-    title: "EnjoySpring — 3D Animated Story Ad",
+    id: "beer-belly-3d-animated-health-ad",
+    title: "Beer Belly — 3D Animated Health Ad",
     category: "ai",
-    description: "Pixar-style 3D animated ad — character-driven story with an emotional hook.",
-    thumbnail: "https://lh3.googleusercontent.com/d/18VzlC1-cdksGYkivcuJf2LmXoh50YBFt=w480",
-    mp4: "https://drive.google.com/uc?export=download&id=18VzlC1-cdksGYkivcuJf2LmXoh50YBFt",
+    description: "3D animated health ad with a bold visual hook and clear, punchy captions.",
+    thumbnail: "https://lh3.googleusercontent.com/d/14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb=w480",
+    mp4: "https://drive.google.com/uc?export=download&id=14Nm3wAfF4X4sQdI5DF2L7paSIxCZpkxb",
   },
   {
-    id: "animation-showcase",
+    id: "motion-graphics-showcase",
     title: "Motion Graphics Showcase",
     category: "motion",
     description: "Motion-graphics style edit with animated energy from start to finish.",
@@ -109,7 +109,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1lknfYgwPXlHYyHldIDYTcpKMizvjpg0c",
   },
   {
-    id: "car-wash-ad-version-1",
+    id: "auto-detailing-commercial-cut-i",
     title: "Auto Detailing — Commercial, Cut I",
     category: "ads",
     description: "High-gloss automotive service ad with punchy service callouts.",
@@ -117,7 +117,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1Q45ym55o94obSiNHnTpHHPGA11YDi3F2",
   },
   {
-    id: "car-wash-ad-version-2",
+    id: "auto-detailing-commercial-cut-ii",
     title: "Auto Detailing — Commercial, Cut II",
     category: "ads",
     description: "Alternate cut of the car wash ad with a different pacing arc.",
@@ -125,7 +125,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1BYMzZmjagMEGVvJvgaynnlmDtzcSRKSD",
   },
   {
-    id: "corvael-product-ad",
+    id: "corvael-premium-product-commercial",
     title: "Corvael — Premium Product Commercial",
     category: "ads",
     description: "Sleek commercial edit — premium look, snappy transitions.",
@@ -133,7 +133,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1_mPqd8Nap_WcgxniaEF6UHF3Fu1RFI4a",
   },
   {
-    id: "deep-collagen-ai-video-ad",
+    id: "deep-collagen-ai-skincare-commercial",
     title: "Deep Collagen — AI Skincare Commercial",
     category: "ai",
     description: "AI-assisted skincare ad with a smooth, texture-led edit.",
@@ -141,7 +141,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1SqiKN-UFtKMNVUF6_e1BGGLAiLfiKbWC",
   },
   {
-    id: "female-weight-loss-belly-ad",
+    id: "body-transformation-direct-response-ad",
     title: "Body Transformation — Direct-Response Ad",
     category: "ads",
     description: "Direct-response style ad with a clear before/after arc.",
@@ -149,7 +149,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1T0-QhgMMKhTJWj3B7vrsvqcafzjDXw1m",
   },
   {
-    id: "kaliqo-ai-video-ad",
+    id: "kaliqo-ai-campaign-film",
     title: "Kaliqo — AI Campaign Film",
     category: "ai",
     description: "Neon-lit AI campaign ad made for algorithmic feeds.",
@@ -157,7 +157,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1nCeusNztcXw1BTb-2wYA6flzuvN_zO9z",
   },
   {
-    id: "mana-gummies-product-ad",
+    id: "mana-gummies-product-commercial",
     title: "Mana Gummies — Product Commercial",
     category: "ads",
     description: "Colorful gummies promo with playful transitions and a sweet finish.",
@@ -165,7 +165,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1UlJQXdH78fAC3G4tosu1WvERq1uTs3Y4",
   },
   {
-    id: "oregano-ai-video-ad",
+    id: "oregano-ai-commercial-cut-i",
     title: "Oregano — AI Commercial, Cut I",
     category: "ai",
     description: "Food-forward AI ad with appetite-driven pacing.",
@@ -173,7 +173,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1qHKuipWG08jDgfXfq3AH07HwPY1XVoTa",
   },
   {
-    id: "oregano-ai-video-ad-cut-2",
+    id: "oregano-ai-commercial-cut-ii",
     title: "Oregano — AI Commercial, Cut II",
     category: "ai",
     description: "Second delivery of the oregano campaign — new rhythm, tighter cut.",
@@ -181,7 +181,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=15pV203op-r68xWoKcI3ago4d-yko1gw7",
   },
   {
-    id: "parasite-gut-lining-ad",
+    id: "gut-health-wellness-explainer-ad",
     title: "Gut Health — Wellness Explainer Ad",
     category: "ads",
     description: "Wellness explainer ad with clean on-screen information hierarchy.",
@@ -189,7 +189,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1D7PRUusrHm9EB35WSzgYak_yUuV-LiaE",
   },
   {
-    id: "ryze-ai-video-ad",
+    id: "ryze-ai-brand-commercial",
     title: "Ryze — AI Brand Commercial",
     category: "ai",
     description: "Bold AI-assisted promo with a hypnotic, cinematic rhythm.",
@@ -197,7 +197,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1DiZBPvMOv9NgbIcYSmDfcjkH5qXuVjsa",
   },
   {
-    id: "script-01-cinematic-test",
+    id: "script-01-narrative-cinematic-film",
     title: "Script 01 — Narrative Cinematic Film",
     category: "cinematic",
     description: "Scripted cinematic test edit — graded frames and emotional pacing.",
@@ -205,7 +205,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1taUhOqrMxd8CNfjM8dagVdvBdbRDEp6N",
   },
   {
-    id: "srene-ai-video",
+    id: "srene-ai-visual-film",
     title: "SRENE — AI Visual Film",
     category: "ai",
     description: "AI-assisted visual with a hypnotic, cinematic rhythm.",
@@ -213,7 +213,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1dS6vYLUI-nI09A6hADNt_Fv4Y7PK4zcs",
   },
   {
-    id: "the-ancient-lime-clove-tonic",
+    id: "lime-clove-tonic-cinematic-product-film",
     title: "Lime & Clove Tonic — Cinematic Product Film",
     category: "cinematic",
     description: "A bold, texture-led cinematic edit with a flavorful arc.",
@@ -221,7 +221,7 @@ const PROJECTS = [
     mp4: "https://drive.google.com/uc?export=download&id=1jDz_10J83SejZpcPZP50nraZ0ASKPbpF",
   },
   {
-    id: "vorrax-vacuum-product-ad",
+    id: "vorrax-home-appliance-commercial",
     title: "Vorrax — Home Appliance Commercial",
     category: "ads",
     description: "Power-forward appliance ad with sharp product beats.",
